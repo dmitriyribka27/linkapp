@@ -1,2 +1,5 @@
 # QA 1.0.0
 Тесты логики добавлены, запуск CI и физический iPhone требуют подтверждения. Проверить Safari standalone, клавиатуру, копирование, offline после установки, экспорт/импорт, обновление SW, длинные URL, 320–430px. Не считать commit доказательством браузерного QA.
+
+## 1.0.1
+User screenshots confirm initial launch, entry and category creation. New layout requires physical iPhone retest.
