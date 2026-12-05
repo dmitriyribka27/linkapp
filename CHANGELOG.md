@@ -9,3 +9,6 @@ Square 3-column category tiles; category editing inside the category; compact en
 
 # 1.0.3
 Simplified grouped settings, JSON only, segmented theme, rounded surfaces, explicit safe update prompt and fresh precache requests. Database unchanged.
+
+# 1.0.4
+Mobile editor fills available width with 16px side insets; desktop unchanged.

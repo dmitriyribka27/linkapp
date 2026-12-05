@@ -9,3 +9,6 @@ User screenshots confirm initial launch, entry and category creation. New layout
 
 ## 1.0.3
 Settings and update flow changed; physical iPhone and update from older installed PWA require verification. No storage clearing or schema change.
+
+## 1.0.4
+Mobile editor width fix based on user screenshot. Physical iPhone retest pending.
