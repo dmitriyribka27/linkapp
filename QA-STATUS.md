@@ -15,3 +15,6 @@ Mobile editor width fix based on user screenshot. Physical iPhone retest pending
 
 ## 1.1.0
 New type validation tests added. Physical iPhone modal navigation and export/import retest pending.
+
+## 1.1.1
+User screenshots confirm project sections in 1.1.0. Added quick-copy logic tests. Physical iPhone back navigation and clipboard retest pending.
