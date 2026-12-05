@@ -18,3 +18,6 @@ Project prompts and links, typed entries, modal detail with in-place editing, ba
 
 # 1.1.1
 Quick copy in every record row, corrected link icon, hierarchical back navigation. Copy uses note text / prompt / project URLs, not metadata. Database unchanged.
+
+# 1.1.2
+Editor text inset; full muted comment on compact list rows, without truncation. Copy and edit actions stay at the top. No data changes.

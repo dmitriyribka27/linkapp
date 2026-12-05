@@ -18,3 +18,6 @@ New type validation tests added. Physical iPhone modal navigation and export/imp
 
 ## 1.1.1
 User screenshots confirm project sections in 1.1.0. Added quick-copy logic tests. Physical iPhone back navigation and clipboard retest pending.
+
+## 1.1.2
+User screenshots confirm 1.1.1 quick-copy layout. Verify text inset, long multiline comments and narrow viewport on iPhone.

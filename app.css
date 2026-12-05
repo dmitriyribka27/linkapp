@@ -20,3 +20,6 @@
 
 /* 1.1.1 — independent quick-copy and edit actions */
 .entry-head{padding-right:4px;gap:0}.entry-head>.icon{width:44px;min-width:44px;flex:0 0 44px}.entry-head>.icon svg{width:19px;height:19px}.entry-toggle{min-width:0;gap:5px}.entry-indicators:empty{display:none}.entry-head>.icon:active{background:transparent}.project-tool svg{overflow:visible}
+
+/* 1.1.2 — comfortable editor inset and full comment in compact row */
+.form .panel textarea,.form .panel input:not([type=checkbox]){padding:10px 9px;border-radius:9px}.form .panel textarea{line-height:1.55}.entry-comment{display:block;font-size:12px;font-weight:400;line-height:1.45;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;margin-top:3px}.entry-head{align-items:flex-start}.entry-head>.icon{margin-top:8px}.entry-toggle{align-items:flex-start}.entry-indicators{padding-top:3px}
