@@ -1,1 +1,1 @@
-{"name":"linkapp","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node --test tests/backup.test.js"}}
+{"name":"linkapp","version":"1.0.2","private":true,"type":"module","scripts":{"test":"node --test tests/backup.test.js"}}

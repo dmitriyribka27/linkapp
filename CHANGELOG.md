@@ -3,3 +3,6 @@
 
 # 1.0.1
 Compact native-inspired UI, editor viewport, focus, category icon/color picker, favorite/pin indicators, URL normalization, long text expansion. Database unchanged.
+
+# 1.0.2
+Square 3-column category tiles; category editing inside the category; compact entry rows with collapsed content, independent pencil, disclosure, metadata and indicators. No data schema changes.

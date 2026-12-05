@@ -3,3 +3,6 @@
 
 ## 1.0.1
 User screenshots confirm initial launch, entry and category creation. New layout requires physical iPhone retest.
+
+## 1.0.2
+1.0.1 launch and retained entry/category verified by user screenshots. New tiles and disclosure require mobile retest. No database changes.
