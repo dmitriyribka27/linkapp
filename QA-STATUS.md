@@ -6,3 +6,6 @@ User screenshots confirm initial launch, entry and category creation. New layout
 
 ## 1.0.2
 1.0.1 launch and retained entry/category verified by user screenshots. New tiles and disclosure require mobile retest. No database changes.
+
+## 1.0.3
+Settings and update flow changed; physical iPhone and update from older installed PWA require verification. No storage clearing or schema change.
