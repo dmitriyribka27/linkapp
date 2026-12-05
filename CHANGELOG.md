@@ -12,3 +12,6 @@ Simplified grouped settings, JSON only, segmented theme, rounded surfaces, expli
 
 # 1.0.4
 Mobile editor fills available width with 16px side insets; desktop unchanged.
+
+# 1.1.0
+Project prompts and links, typed entries, modal detail with in-place editing, backup schema v2 with v1 compatibility. Existing IndexedDB schema unchanged.

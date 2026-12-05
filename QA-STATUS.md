@@ -12,3 +12,6 @@ Settings and update flow changed; physical iPhone and update from older installe
 
 ## 1.0.4
 Mobile editor width fix based on user screenshot. Physical iPhone retest pending.
+
+## 1.1.0
+New type validation tests added. Physical iPhone modal navigation and export/import retest pending.
